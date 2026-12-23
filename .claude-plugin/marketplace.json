@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "woocommerce-dropshipping-with-dsers",
+  "description": "Run dropshipping on your WooCommerce store with DSers: connect the store, find products that already sell on AliExpress, Alibaba, and 1688 with shipping cost to your buyers, import them, sort them into categories and tags, publish as drafts or live, and place and track supplier orders.",
+  "owner": {
+    "name": "lofder",
+    "url": "https://github.com/lofder"
+  },
+  "plugins": [
+    {
+      "name": "woocommerce-dropshipping-with-dsers",
+      "description": "Run dropshipping on your WooCommerce store with DSers: connect the store, find products that already sell on AliExpress, Alibaba, and 1688 with shipping cost to your buyers, import them, sort them into categories and tags, publish as drafts or live, and place and track supplier orders.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "lofder",
+        "url": "https://github.com/lofder"
+      },
+      "homepage": "https://github.com/lofder/woocommerce-dropshipping-with-dsers",
+      "repository": "https://github.com/lofder/woocommerce-dropshipping-with-dsers",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "dropshipping",
+        "dropship",
+        "dropshipper",
+        "woocommerce-dropshipping",
+        "woocommerce-store",
+        "wordpress",
+        "aliexpress-to-woocommerce",
+        "import-products",
+        "publish-products",
+        "order-fulfillment",
+        "order-tracking",
+        "find-products",
+        "products-to-sell",
+        "dropshipping-suppliers",
+        "store-setup",
+        "aliexpress",
+        "aliexpress-dropshipping",
+        "alibaba",
+        "1688",
+        "dvan",
+        "dsers",
+        "dsers-mcp",
+        "ecommerce",
+        "mcp",
+        "shopify",
+        "wix",
+        "woocommerce",
+        "ebay",
+        "tiktok-shop",
+        "amazon",
+        "walmart",
+        "big-cartel",
+        "jumpseller",
+        "bigcommerce",
+        "shopline",
+        "lpqv"
+      ]
+    }
+  ]
+}
