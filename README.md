@@ -1,4 +1,4 @@
-# WooCommerce Dropshipping with DSers — AliExpress Import & Order Fulfillment
+# WooCommerce Dropshipping with DSers by lofder — AliExpress Import & Order Fulfillment
 
 Run dropshipping on your WooCommerce store with DSers: connect the store, find products that already sell on AliExpress, Alibaba, and 1688 with shipping cost to your buyers, import them, sort them into categories and tags, publish as drafts or live, and place and track supplier orders.
 
